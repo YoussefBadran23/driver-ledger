@@ -1,0 +1,5 @@
+Trip ID,Begin Trip Time,Status,Payment Method,Fare Amount,Service Fee,Distance (miles),Duration (seconds)
+a1b2c3-001,2026-11-29 08:12:00,COMPLETED,Cash,145.50,-36.38,6.2,1320
+a1b2c3-002,2026-11-29 09:05:00,COMPLETED,Card,210.00,-52.50,9.8,1980
+a1b2c3-003,2026-11-29 10:40:00,RIDER_CANCELED,Card,0,0,0,0
+a1b2c3-004,2026-11-29 18:22:00,COMPLETED,Cash,"1,020.00",-255.00,31.4,4200
