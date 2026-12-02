@@ -8,5 +8,5 @@ window.DL_CONFIG = {
   // This app has one user. His account is created once in the Supabase dashboard
   // (Authentication > Users > Add user), and sign-ups are turned off there, so nobody else can register.
   ownerName: "Abdelrahman",
-  ownerEmail: ""        // his login email; any other account is signed out right away
+  ownerEmail: "man@uber.com"        // his login email; any other account is signed out right away
 };
